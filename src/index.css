@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  prefersdark: false;
+
+  --color-primary: #6934e5;
+  --color-secondary: #14b8a6;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background: white;
+  color: black;
+}
